@@ -62,8 +62,10 @@ patitas-motor/
 │   ├── editor.js
 │   ├── catalogo.js
 │   ├── recursion.js
+│   ├── rendimiento.js
 │   └── todo.js
 ├── bitacora.md
+├── RENDIMIENTO.md
 └── README.md
 ```
 
@@ -108,6 +110,7 @@ node pruebas/cola.js
 node pruebas/editor.js
 node pruebas/catalogo.js
 node pruebas/recursion.js
+node pruebas/rendimiento.js
 ```
 
 `pruebas/cola.js` incluye la comparación de rendimiento entre la cola con nodos y un arreglo con `push` y `shift` (100.000 turnos). `pruebas/recursion.js` muestra el desbordamiento de la pila con 100.000 nodos.
@@ -178,6 +181,10 @@ n es la cantidad de nodos, turnos, acciones o servicios (según la estructura).
 | Catálogo | buscarServicio, rutaDeServicio | O(n) en el peor caso (se detienen al encontrar el servicio) |
 
 Nota sobre la recursión: las versiones recursivas sobre la lista gastan un marco de la pila de llamadas por nodo. Con listas de decenas de miles de nodos ocurre `RangeError: Maximum call stack size exceeded`, así que para operaciones que pueden recorrer muchos nodos conviene usar las versiones iterativas.
+
+## Rendimiento
+
+Las mediciones, la proyección y la comparación con la versión basada en arreglos están en [RENDIMIENTO.md](RENDIMIENTO.md).
 
 ## Versión
 
